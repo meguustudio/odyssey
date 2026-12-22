@@ -1,0 +1,16 @@
+Odyssey is an offline Android companion for fifth edition tabletop roleplaying built on the System Reference Document 5.2.1 (CC-BY-4.0).
+
+Features:
+- Compendium: Browse 339 spells, 330 monsters and animals, 258 magic items, 12 classes (Levels 1 to 20), 9 species, backgrounds, feats, equipment, and 218 rules glossary entries with search, filters, and bookmarks.
+- Character sheets: Build and run Level 1 to 20 characters with Combat, Spells, Features, and Gear tabs, Short and Long Rest tracking, Death Saving Throws, and a dice log showing each roll's math. Add custom weapons, rest-tracked features, or spells directly on the sheet.
+- Pocket DM tracker: Assemble encounters from party heroes and SRD monsters, calculate encounter XP budgets, roll and step through initiative, track HP, Temporary HP, conditions, and concentration checks, and roll attacks from inline monster stat blocks.
+- Delve Arena (Levels 1 to 5): Test builds across all 12 core classes by copying a Level 1 to 5 character into the arena without changing your tabletop sheet. Includes zone combat, Weapon Masteries, combat interrupts, and an optional Turn Coach.
+- Custom content packs (.odysseypack): Import homebrew expansions or translation overlays offline through the Android file picker with no storage permissions.
+- Themes: Switch between Dark Obsidian and Light Parchment themes, with system font scaling support.
+
+Privacy and Open Source:
+- Works offline and does not request the INTERNET permission.
+- No telemetry, ads, or proprietary SDKs.
+- App and engine source code licensed under GPL-3.0-or-later.
+
+This work includes material from the System Reference Document 5.2.1 ("SRD 5.2.1") by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.

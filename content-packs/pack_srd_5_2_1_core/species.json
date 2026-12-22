@@ -1,0 +1,254 @@
+[
+  {
+    "id": "srd:species.human",
+    "name": "Human",
+    "creatureType": "HUMANOID",
+    "size": "MEDIUM",
+    "speedFt": 30,
+    "darkvisionFt": 0,
+    "hpBonusPerLevel": 0,
+    "damageResistances": [],
+    "traitIds": [
+      "srd:trait.resourceful",
+      "srd:trait.skillful",
+      "srd:trait.versatile"
+    ],
+    "summary": "Resourceful (gain Heroic Inspiration on Long Rest), Skillful (+1 skill), and Versatile (+1 Origin Feat).",
+    "glossaryRefs": [
+      "srd:glossary.heroic_inspiration"
+    ],
+    "traits": [],
+    "lineages": []
+  },
+  {
+    "id": "srd:species.dwarf",
+    "name": "Dwarf",
+    "creatureType": "HUMANOID",
+    "size": "MEDIUM",
+    "speedFt": 30,
+    "darkvisionFt": 120,
+    "hpBonusPerLevel": 1,
+    "damageResistances": [
+      "POISON"
+    ],
+    "traitIds": [
+      "srd:trait.darkvision_120",
+      "srd:trait.dwarven_resilience",
+      "srd:trait.dwarven_toughness",
+      "srd:trait.stonecunning"
+    ],
+    "summary": "Darkvision 120 ft, Poison Resistance & Advantage vs Poisoned, +1 Max HP per level, and Stonecunning.",
+    "glossaryRefs": [
+      "srd:glossary.darkvision",
+      "srd:glossary.poisoned"
+    ],
+    "traits": [],
+    "lineages": []
+  },
+  {
+    "id": "srd:species.elf",
+    "name": "Elf",
+    "creatureType": "HUMANOID",
+    "size": "MEDIUM",
+    "speedFt": 30,
+    "darkvisionFt": 60,
+    "hpBonusPerLevel": 0,
+    "damageResistances": [],
+    "traitIds": [
+      "srd:trait.darkvision_60",
+      "srd:trait.elven_lineage",
+      "srd:trait.fey_ancestry",
+      "srd:trait.keen_senses",
+      "srd:trait.trance"
+    ],
+    "summary": "Darkvision 60 ft, Fey Ancestry (Advantage vs Charmed), Keen Senses, Trance (immune to magical sleep), and Elven Lineage: Drow (120 ft Darkvision, Dancing Lights, Faerie Fire Lv 3, Darkness Lv 5), High Elf (Prestidigitation, Detect Magic Lv 3, Misty Step Lv 5), or Wood Elf (35 ft Speed, Druidcraft, Longstrider Lv 3, Pass without Trace Lv 5).",
+    "glossaryRefs": [
+      "srd:glossary.darkvision",
+      "srd:glossary.elven_lineage",
+      "srd:glossary.charmed"
+    ],
+    "traits": [],
+    "lineages": [
+      {
+        "id": "drow",
+        "name": "Drow",
+        "description": "Darkvision 120 ft.; Dancing Lights, Faerie Fire (Lv 3), Darkness (Lv 5)."
+      },
+      {
+        "id": "high_elf",
+        "name": "High Elf",
+        "description": "Prestidigitation (swappable), Detect Magic (Lv 3), Misty Step (Lv 5)."
+      },
+      {
+        "id": "wood_elf",
+        "name": "Wood Elf",
+        "description": "Speed 35 ft.; Druidcraft, Longstrider (Lv 3), Pass without Trace (Lv 5)."
+      }
+    ]
+  },
+  {
+    "id": "srd:species.orc",
+    "name": "Orc",
+    "creatureType": "HUMANOID",
+    "size": "MEDIUM",
+    "speedFt": 30,
+    "darkvisionFt": 120,
+    "hpBonusPerLevel": 0,
+    "damageResistances": [],
+    "traitIds": [
+      "srd:trait.adrenaline_rush",
+      "srd:trait.darkvision_120",
+      "srd:trait.relentless_endurance"
+    ],
+    "summary": "Adrenaline Rush (Bonus Action Dash + Temp HP = PB, PB/Rest), Darkvision 120 ft, and Relentless Endurance (drop to 1 HP instead of 0, 1/Long Rest).",
+    "glossaryRefs": [
+      "srd:glossary.darkvision",
+      "srd:glossary.bonus_action"
+    ],
+    "traits": [],
+    "lineages": []
+  },
+  {
+    "id": "srd:species.dragonborn",
+    "name": "Dragonborn",
+    "creatureType": "HUMANOID",
+    "size": "MEDIUM",
+    "speedFt": 30,
+    "darkvisionFt": 60,
+    "hpBonusPerLevel": 0,
+    "damageResistances": [],
+    "traitIds": [
+      "srd:trait.draconic_ancestry",
+      "srd:trait.breath_weapon",
+      "srd:trait.damage_resistance",
+      "srd:trait.darkvision_60",
+      "srd:trait.draconic_flight"
+    ],
+    "summary": "Darkvision 60 ft, Draconic Ancestry (elemental Damage Resistance), Breath Weapon (replace 1 attack: 15-ft Cone or 30-ft Line, 1d10 at Lv 1 / 2d10 at Lv 5, DEX Save DC 8 + CON + PB, PB/Long Rest), and Draconic Flight at Lv 5 (Bonus Action, Fly Speed = Speed, 1/Long Rest).",
+    "glossaryRefs": [
+      "srd:glossary.darkvision",
+      "srd:glossary.breath_weapon",
+      "srd:glossary.damage_resistance"
+    ],
+    "traits": [],
+    "lineages": []
+  },
+  {
+    "id": "srd:species.gnome",
+    "name": "Gnome",
+    "creatureType": "HUMANOID",
+    "size": "SMALL",
+    "speedFt": 30,
+    "darkvisionFt": 60,
+    "hpBonusPerLevel": 0,
+    "damageResistances": [],
+    "traitIds": [
+      "srd:trait.darkvision_60",
+      "srd:trait.gnomish_cunning",
+      "srd:trait.gnomish_lineage"
+    ],
+    "summary": "Darkvision 60 ft, Gnomish Cunning (Advantage on INT, WIS, and CHA saving throws), and Gnomish Lineage: Forest Gnome (Minor Illusion, Speak with Animals PB/Long Rest) or Rock Gnome (Mending, Prestidigitation).",
+    "glossaryRefs": [
+      "srd:glossary.darkvision",
+      "srd:glossary.gnomish_cunning"
+    ],
+    "traits": [],
+    "lineages": [
+      {
+        "id": "forest_gnome",
+        "name": "Forest Gnome",
+        "description": "Minor Illusion; Speak with Animals PB/Long Rest."
+      },
+      {
+        "id": "rock_gnome",
+        "name": "Rock Gnome",
+        "description": "Mending and Prestidigitation; clockwork tinker devices."
+      }
+    ]
+  },
+  {
+    "id": "srd:species.goliath",
+    "name": "Goliath",
+    "creatureType": "HUMANOID",
+    "size": "MEDIUM",
+    "speedFt": 35,
+    "darkvisionFt": 0,
+    "hpBonusPerLevel": 0,
+    "damageResistances": [],
+    "traitIds": [
+      "srd:trait.giant_ancestry",
+      "srd:trait.large_form",
+      "srd:trait.powerful_build"
+    ],
+    "summary": "Speed 35 ft, Giant Ancestry boon (PB/Long Rest: Cloud's Jaunt, Fire's Burn, Frost's Chill, Hill's Tumble, Stone's Endurance, or Storm's Thunder), Powerful Build (Advantage to end Grappled), and Large Form at Lv 5 (Bonus Action, Large size, +10 ft Speed, Advantage on STR checks, 1/Long Rest).",
+    "glossaryRefs": [
+      "srd:glossary.giant_ancestry",
+      "srd:glossary.grappled"
+    ],
+    "traits": [],
+    "lineages": []
+  },
+  {
+    "id": "srd:species.halfling",
+    "name": "Halfling",
+    "creatureType": "HUMANOID",
+    "size": "SMALL",
+    "speedFt": 30,
+    "darkvisionFt": 0,
+    "hpBonusPerLevel": 0,
+    "damageResistances": [],
+    "traitIds": [
+      "srd:trait.brave",
+      "srd:trait.halfling_nimbleness",
+      "srd:trait.luck",
+      "srd:trait.naturally_stealthy"
+    ],
+    "summary": "Brave (Advantage vs Frightened), Halfling Nimbleness, Luck (reroll natural 1 on any D20 Test), and Naturally Stealthy (Hide behind allies at least one size larger).",
+    "glossaryRefs": [
+      "srd:glossary.halfling_luck",
+      "srd:glossary.frightened",
+      "srd:glossary.hide"
+    ],
+    "traits": [],
+    "lineages": []
+  },
+  {
+    "id": "srd:species.tiefling",
+    "name": "Tiefling",
+    "creatureType": "HUMANOID",
+    "size": "MEDIUM",
+    "speedFt": 30,
+    "darkvisionFt": 60,
+    "hpBonusPerLevel": 0,
+    "damageResistances": [],
+    "traitIds": [
+      "srd:trait.darkvision_60",
+      "srd:trait.fiendish_legacy",
+      "srd:trait.otherworldly_presence"
+    ],
+    "summary": "Darkvision 60 ft, Otherworldly Presence (Thaumaturgy), and Fiendish Legacy: Abyssal (Poison Res, Poison Spray / Ray of Sickness Lv 3 / Hold Person Lv 5), Chthonic (Necrotic Res, Chill Touch / False Life Lv 3 / Ray of Enfeeblement Lv 5), or Infernal (Fire Res, Fire Bolt / Hellish Rebuke Lv 3 / Darkness Lv 5).",
+    "glossaryRefs": [
+      "srd:glossary.darkvision",
+      "srd:glossary.fiendish_legacy",
+      "srd:glossary.damage_resistance"
+    ],
+    "traits": [],
+    "lineages": [
+      {
+        "id": "abyssal",
+        "name": "Abyssal",
+        "description": "Poison resistance; Poison Spray, Ray of Sickness (Lv 3), Hold Person (Lv 5)."
+      },
+      {
+        "id": "chthonic",
+        "name": "Chthonic",
+        "description": "Necrotic resistance; Chill Touch, False Life (Lv 3), Ray of Enfeeblement (Lv 5)."
+      },
+      {
+        "id": "infernal",
+        "name": "Infernal",
+        "description": "Fire resistance; Fire Bolt, Hellish Rebuke (Lv 3), Darkness (Lv 5)."
+      }
+    ]
+  }
+]

@@ -1,0 +1,700 @@
+{
+  "terrainPresets": [
+    {
+      "id": "srd:terrain.stone_corridor",
+      "name": "Weathered Stone Corridor",
+      "flavorText": "Cold flagstone echoes underfoot. Torchlight flickers cleanly across the chamber.",
+      "terrainTags": [],
+      "startingEnemyZone": "NEAR"
+    },
+    {
+      "id": "srd:terrain.crumbled_pillars",
+      "name": "Hall of Crumbled Pillars",
+      "flavorText": "Toppled marble columns scatter the floor, offering Half Cover (+2 AC & DEX Saves) against ranged fire.",
+      "terrainTags": [
+        "HALF_COVER"
+      ],
+      "startingEnemyZone": "NEAR"
+    },
+    {
+      "id": "srd:terrain.flooded_crypt",
+      "name": "Flooded Crypt",
+      "flavorText": "Ankle-deep dark water and slick rubble turn the room into Difficult Terrain.",
+      "terrainTags": [
+        "DIFFICULT_TERRAIN"
+      ],
+      "startingEnemyZone": "NEAR"
+    },
+    {
+      "id": "srd:terrain.shadowed_cavern",
+      "name": "Shadowed Cavern",
+      "flavorText": "Deep shadows cloak the walls (Dim Light / Darkness). Creatures without Darkvision struggle to aim cleanly.",
+      "terrainTags": [
+        "DIM_LIGHT_OR_DARKNESS"
+      ],
+      "startingEnemyZone": "FAR"
+    }
+  ],
+  "dungeonEvents": [
+    {
+      "id": "srd:event.locked_reliquary",
+      "title": "The Locked Iron Reliquary",
+      "promptText": "Tucked behind a collapsed alcove sits an ironbound coffer bearing a rusted brass lock.",
+      "options": [
+        {
+          "id": "pick_lock",
+          "label": "Pick the lock (Sleight of Hand DC 12)",
+          "skill": "SLEIGHT_OF_HAND",
+          "dc": 12,
+          "successGold": 35,
+          "successXp": 50,
+          "successItemId": "srd:item.potion_of_healing",
+          "failureDamageDice": "1d4",
+          "failureDamageType": "POISON"
+        },
+        {
+          "id": "force_open",
+          "label": "Pry it open with brute strength (Athletics DC 14)",
+          "skill": "ATHLETICS",
+          "dc": 14,
+          "successGold": 30,
+          "successXp": 50,
+          "failureDamageDice": "1d4",
+          "failureDamageType": "BLUDGEONING"
+        }
+      ]
+    },
+    {
+      "id": "srd:event.arcane_shrine",
+      "title": "Whispering Runic Pedestal",
+      "promptText": "Faint blue runes pulse around a cracked obelisk, humming with latent magical energy.",
+      "options": [
+        {
+          "id": "decipher_runes",
+          "label": "Decipher the glyphs (Arcana DC 12)",
+          "skill": "ARCANA",
+          "dc": 12,
+          "successGold": 25,
+          "successXp": 50,
+          "grantsHeroicInspiration": true,
+          "failureDamageDice": "1d6",
+          "failureDamageType": "FORCE"
+        },
+        {
+          "id": "offer_prayer",
+          "label": "Invoke an ancient blessing (Religion DC 12)",
+          "skill": "RELIGION",
+          "dc": 12,
+          "successGold": 20,
+          "successXp": 50,
+          "grantsHeroicInspiration": true,
+          "failureDamageDice": "1d4",
+          "failureDamageType": "RADIANT"
+        }
+      ]
+    },
+    {
+      "id": "srd:event.tripwire_corridor",
+      "title": "The Rigged Flagstone Hall",
+      "promptText": "Shallow grooves cross the worn limestone ahead, and iron dart slits line the upper molding.",
+      "options": [
+        {
+          "id": "spot_triggers",
+          "label": "Scan the flagstones for pressure plates (Perception DC 13)",
+          "skill": "PERCEPTION",
+          "dc": 13,
+          "successGold": 30,
+          "successXp": 60,
+          "successItemId": "srd:item.torch",
+          "failureDamageDice": "1d6",
+          "failureDamageType": "PIERCING"
+        },
+        {
+          "id": "disarm_mechanism",
+          "label": "Trace and wedge the counterweight latch (Investigation DC 12)",
+          "skill": "INVESTIGATION",
+          "dc": 12,
+          "successGold": 40,
+          "successXp": 75,
+          "successItemId": "srd:item.potion_of_healing",
+          "failureDamageDice": "1d6",
+          "failureDamageType": "PIERCING"
+        }
+      ]
+    },
+    {
+      "id": "srd:event.sleeping_patrol",
+      "title": "The Dozing Watch",
+      "promptText": "Two dungeon sentries slump beside a dying brazier, their supply satchel resting within arm's reach.",
+      "options": [
+        {
+          "id": "slip_past",
+          "label": "Pilfer their satchel in silence (Stealth DC 13)",
+          "skill": "STEALTH",
+          "dc": 13,
+          "successGold": 45,
+          "successXp": 75,
+          "successItemId": "srd:item.potion_of_healing",
+          "failureDamageDice": "1d6",
+          "failureDamageType": "SLASHING"
+        },
+        {
+          "id": "bluff_patrol",
+          "label": "Pose as the relief watch to claim the pack (Persuasion DC 14)",
+          "skill": "PERSUASION",
+          "dc": 14,
+          "successGold": 35,
+          "successXp": 75,
+          "grantsHeroicInspiration": true,
+          "failureDamageDice": "1d6",
+          "failureDamageType": "BLUDGEONING"
+        }
+      ]
+    },
+    {
+      "id": "srd:event.subterranean_crossing",
+      "title": "The Collapsed Cistern",
+      "promptText": "Cold runoff rushes through a sunken aqueduct, separating you from a weathered supply crate on the far ledge.",
+      "options": [
+        {
+          "id": "read_currents",
+          "label": "Read the water flow and pick solid footing (Survival DC 12)",
+          "skill": "SURVIVAL",
+          "dc": 12,
+          "successGold": 35,
+          "successXp": 60,
+          "successItemId": "srd:item.torch",
+          "failureDamageDice": "1d6",
+          "failureDamageType": "COLD"
+        },
+        {
+          "id": "vault_ledges",
+          "label": "Vault across the wet masonry ledges (Acrobatics DC 13)",
+          "skill": "ACROBATICS",
+          "dc": 13,
+          "successGold": 40,
+          "successXp": 75,
+          "grantsHeroicInspiration": true,
+          "failureDamageDice": "1d6",
+          "failureDamageType": "BLUDGEONING"
+        }
+      ]
+    },
+    {
+      "id": "srd:event.wounded_delver",
+      "title": "The Fallen Scout",
+      "promptText": "A bruised scout leans against a cracked pillar, clutching a torn leather satchel and muttering about traps ahead.",
+      "options": [
+        {
+          "id": "tend_wounds",
+          "label": "Stabilize and dress the scout's injuries (Medicine DC 12)",
+          "skill": "MEDICINE",
+          "dc": 12,
+          "successGold": 30,
+          "successXp": 75,
+          "successItemId": "srd:item.potion_of_healing",
+          "failureDamageDice": "1d4",
+          "failureDamageType": "NECROTIC"
+        },
+        {
+          "id": "read_warnings",
+          "label": "Sift real warnings from fevered rambling (Insight DC 13)",
+          "skill": "INSIGHT",
+          "dc": 13,
+          "successGold": 45,
+          "successXp": 75,
+          "grantsHeroicInspiration": true,
+          "failureDamageDice": "1d4",
+          "failureDamageType": "PSYCHIC"
+        }
+      ]
+    },
+    {
+      "id": "srd:event.veiled_merchant",
+      "title": "The Lantern-Lit Peddler",
+      "promptText": "A hooded scavenger sits beside a brass lantern, offering salvaged delve supplies in exchange for safe passage.",
+      "options": [
+        {
+          "id": "haggle_supplies",
+          "label": "Negotiate fair terms for surplus provisions (Persuasion DC 13)",
+          "skill": "PERSUASION",
+          "dc": 13,
+          "successGold": 50,
+          "successXp": 60,
+          "successItemId": "srd:item.potion_of_healing",
+          "failureDamageDice": "1d4",
+          "failureDamageType": "POISON"
+        },
+        {
+          "id": "spot_forgery",
+          "label": "Read the peddler's tell before sealing the deal (Insight DC 12)",
+          "skill": "INSIGHT",
+          "dc": 12,
+          "successGold": 40,
+          "successXp": 75,
+          "successItemId": "srd:weapon.dagger",
+          "failureDamageDice": "1d6",
+          "failureDamageType": "PIERCING"
+        }
+      ]
+    },
+    {
+      "id": "srd:event.hidden_armory",
+      "title": "The Sealed Guard Cache",
+      "promptText": "A faded relief of crossed spears marks what looks like a bricked-over garrison locker.",
+      "options": [
+        {
+          "id": "find_catch",
+          "label": "Locate the concealed mortar latch (Investigation DC 14)",
+          "skill": "INVESTIGATION",
+          "dc": 14,
+          "successGold": 60,
+          "successXp": 100,
+          "successItemId": "srd:weapon.shortsword",
+          "failureDamageDice": "1d6",
+          "failureDamageType": "FIRE"
+        },
+        {
+          "id": "listen_draft",
+          "label": "Track the cold air draft to a loose capstone (Perception DC 13)",
+          "skill": "PERCEPTION",
+          "dc": 13,
+          "successGold": 45,
+          "successXp": 75,
+          "successItemId": "srd:item.potion_of_healing",
+          "failureDamageDice": "1d4",
+          "failureDamageType": "BLUDGEONING"
+        }
+      ]
+    }
+  ],
+  "pregenHeroes": [
+    {
+      "id": "srd:pregen.kael_fighter",
+      "name": "Kael",
+      "classId": "srd:class.fighter",
+      "speciesId": "srd:species.human",
+      "backgroundId": "srd:background.soldier",
+      "baseAbilities": {
+        "STR": 15,
+        "DEX": 13,
+        "CON": 14,
+        "INT": 8,
+        "WIS": 12,
+        "CHA": 10
+      },
+      "backgroundBonuses": {
+        "STR": 2,
+        "CON": 1
+      },
+      "fightingStyleId": "srd:feat.defense",
+      "activeMasteryWeapons": [
+        "srd:weapon.longsword",
+        "srd:weapon.greatsword",
+        "srd:weapon.javelin"
+      ],
+      "preparedSpellIds": []
+    },
+    {
+      "id": "srd:pregen.lyra_rogue",
+      "name": "Lyra",
+      "classId": "srd:class.rogue",
+      "speciesId": "srd:species.elf",
+      "speciesLineageId": "high_elf",
+      "speciesSpellAbility": "INT",
+      "backgroundId": "srd:background.criminal",
+      "baseAbilities": {
+        "STR": 8,
+        "DEX": 15,
+        "CON": 14,
+        "INT": 13,
+        "WIS": 12,
+        "CHA": 10
+      },
+      "backgroundBonuses": {
+        "DEX": 2,
+        "CON": 1
+      },
+      "activeMasteryWeapons": [
+        "srd:weapon.shortsword",
+        "srd:weapon.dagger"
+      ],
+      "preparedSpellIds": []
+    },
+    {
+      "id": "srd:pregen.thorin_cleric",
+      "name": "Thorin",
+      "classId": "srd:class.cleric",
+      "speciesId": "srd:species.dwarf",
+      "backgroundId": "srd:background.acolyte",
+      "baseAbilities": {
+        "STR": 14,
+        "DEX": 10,
+        "CON": 14,
+        "INT": 8,
+        "WIS": 15,
+        "CHA": 12
+      },
+      "backgroundBonuses": {
+        "WIS": 2,
+        "CHA": 1
+      },
+      "activeMasteryWeapons": [],
+      "preparedSpellIds": [
+        "srd:spell.sacred_flame",
+        "srd:spell.guidance",
+        "srd:spell.cure_wounds",
+        "srd:spell.healing_word",
+        "srd:spell.bless",
+        "srd:spell.guiding_bolt"
+      ]
+    },
+    {
+      "id": "srd:pregen.elowen_wizard",
+      "name": "Elowen",
+      "classId": "srd:class.wizard",
+      "speciesId": "srd:species.human",
+      "backgroundId": "srd:background.sage",
+      "baseAbilities": {
+        "STR": 8,
+        "DEX": 14,
+        "CON": 13,
+        "INT": 15,
+        "WIS": 12,
+        "CHA": 10
+      },
+      "backgroundBonuses": {
+        "INT": 2,
+        "CON": 1
+      },
+      "activeMasteryWeapons": [],
+      "preparedSpellIds": [
+        "srd:spell.fire_bolt",
+        "srd:spell.ray_of_frost",
+        "srd:spell.magic_missile",
+        "srd:spell.shield",
+        "srd:spell.mage_armor",
+        "srd:spell.burning_hands"
+      ]
+    },
+    {
+      "id": "srd:pregen.bram_barbarian",
+      "name": "Bram",
+      "classId": "srd:class.barbarian",
+      "speciesId": "srd:species.goliath",
+      "speciesLineageId": "STONES_ENDURANCE",
+      "backgroundId": "srd:background.soldier",
+      "baseAbilities": {
+        "STR": 15,
+        "DEX": 13,
+        "CON": 14,
+        "INT": 8,
+        "WIS": 12,
+        "CHA": 10
+      },
+      "backgroundBonuses": {
+        "STR": 2,
+        "CON": 1
+      },
+      "activeMasteryWeapons": [
+        "srd:weapon.greataxe",
+        "srd:weapon.handaxe"
+      ],
+      "preparedSpellIds": []
+    },
+    {
+      "id": "srd:pregen.sora_paladin",
+      "name": "Sora",
+      "classId": "srd:class.paladin",
+      "speciesId": "srd:species.dragonborn",
+      "speciesLineageId": "gold",
+      "backgroundId": "srd:background.acolyte",
+      "baseAbilities": {
+        "STR": 15,
+        "DEX": 10,
+        "CON": 14,
+        "INT": 8,
+        "WIS": 12,
+        "CHA": 13
+      },
+      "backgroundBonuses": {
+        "CHA": 2,
+        "WIS": 1
+      },
+      "activeMasteryWeapons": [
+        "srd:weapon.longsword",
+        "srd:weapon.javelin"
+      ],
+      "preparedSpellIds": [
+        "srd:spell.divine_smite",
+        "srd:spell.bless"
+      ]
+    },
+    {
+      "id": "srd:pregen.maren_ranger",
+      "name": "Maren",
+      "classId": "srd:class.ranger",
+      "speciesId": "srd:species.tiefling",
+      "speciesLineageId": "infernal",
+      "speciesSpellAbility": "WIS",
+      "backgroundId": "srd:background.criminal",
+      "baseAbilities": {
+        "STR": 10,
+        "DEX": 15,
+        "CON": 13,
+        "INT": 8,
+        "WIS": 14,
+        "CHA": 12
+      },
+      "backgroundBonuses": {
+        "DEX": 2,
+        "CON": 1
+      },
+      "activeMasteryWeapons": [
+        "srd:weapon.longbow",
+        "srd:weapon.shortsword"
+      ],
+      "preparedSpellIds": [
+        "srd:spell.hunters_mark",
+        "srd:spell.cure_wounds",
+        "srd:spell.ensnaring_strike"
+      ]
+    },
+    {
+      "id": "srd:pregen.perrin_monk",
+      "name": "Perrin",
+      "classId": "srd:class.monk",
+      "speciesId": "srd:species.halfling",
+      "backgroundId": "srd:background.soldier",
+      "baseAbilities": {
+        "STR": 10,
+        "DEX": 15,
+        "CON": 13,
+        "INT": 8,
+        "WIS": 14,
+        "CHA": 12
+      },
+      "backgroundBonuses": {
+        "DEX": 2,
+        "CON": 1
+      },
+      "activeMasteryWeapons": [],
+      "preparedSpellIds": []
+    },
+    {
+      "id": "srd:pregen.nadia_bard",
+      "name": "Nadia",
+      "classId": "srd:class.bard",
+      "speciesId": "srd:species.gnome",
+      "backgroundId": "srd:background.acolyte",
+      "speciesLineageId": "forest_gnome",
+      "speciesSpellAbility": "CHA",
+      "baseAbilities": {
+        "STR": 8,
+        "DEX": 14,
+        "CON": 13,
+        "INT": 10,
+        "WIS": 12,
+        "CHA": 15
+      },
+      "backgroundBonuses": {
+        "CHA": 2,
+        "WIS": 1
+      },
+      "activeMasteryWeapons": [],
+      "preparedSpellIds": [
+        "srd:spell.vicious_mockery",
+        "srd:spell.prestidigitation",
+        "srd:spell.healing_word",
+        "srd:spell.faerie_fire",
+        "srd:spell.dissonant_whispers",
+        "srd:spell.thunderwave"
+      ]
+    },
+    {
+      "id": "srd:pregen.vesper_sorcerer",
+      "name": "Vesper",
+      "classId": "srd:class.sorcerer",
+      "speciesId": "srd:species.dragonborn",
+      "backgroundId": "srd:background.sage",
+      "speciesLineageId": "silver",
+      "baseAbilities": {
+        "STR": 8,
+        "DEX": 14,
+        "CON": 13,
+        "INT": 10,
+        "WIS": 12,
+        "CHA": 15
+      },
+      "backgroundBonuses": {
+        "CON": 2,
+        "WIS": 1
+      },
+      "activeMasteryWeapons": [],
+      "preparedSpellIds": [
+        "srd:spell.fire_bolt",
+        "srd:spell.ray_of_frost",
+        "srd:spell.chill_touch",
+        "srd:spell.prestidigitation",
+        "srd:spell.chromatic_orb",
+        "srd:spell.magic_missile"
+      ]
+    },
+    {
+      "id": "srd:pregen.corvus_warlock",
+      "name": "Corvus",
+      "classId": "srd:class.warlock",
+      "speciesId": "srd:species.tiefling",
+      "backgroundId": "srd:background.criminal",
+      "speciesLineageId": "abyssal",
+      "speciesSpellAbility": "CHA",
+      "baseAbilities": {
+        "STR": 8,
+        "DEX": 14,
+        "CON": 13,
+        "INT": 10,
+        "WIS": 12,
+        "CHA": 15
+      },
+      "backgroundBonuses": {
+        "CON": 2,
+        "DEX": 1
+      },
+      "activeMasteryWeapons": [],
+      "preparedSpellIds": [
+        "srd:spell.eldritch_blast",
+        "srd:spell.chill_touch",
+        "srd:spell.hex",
+        "srd:spell.hellish_rebuke"
+      ]
+    },
+    {
+      "id": "srd:pregen.rowan_druid",
+      "name": "Rowan",
+      "classId": "srd:class.druid",
+      "speciesId": "srd:species.dwarf",
+      "backgroundId": "srd:background.sage",
+      "baseAbilities": {
+        "STR": 10,
+        "DEX": 13,
+        "CON": 14,
+        "INT": 8,
+        "WIS": 15,
+        "CHA": 12
+      },
+      "backgroundBonuses": {
+        "WIS": 2,
+        "CON": 1
+      },
+      "activeMasteryWeapons": [],
+      "preparedSpellIds": [
+        "srd:spell.shillelagh",
+        "srd:spell.produce_flame",
+        "srd:spell.entangle",
+        "srd:spell.cure_wounds",
+        "srd:spell.healing_word",
+        "srd:spell.thunderwave"
+      ]
+    }
+  ],
+  "lootTables": [
+    {
+      "id": "srd:loot.floor_tier_1",
+      "minFloor": 1,
+      "maxFloor": 2,
+      "goldDice": "4d6",
+      "guaranteedGold": 20,
+      "entries": [
+        {
+          "itemId": "srd:item.potion_of_healing",
+          "weight": 4,
+          "quantity": 1
+        },
+        {
+          "itemId": "srd:item.torch",
+          "weight": 2,
+          "quantity": 2
+        },
+        {
+          "itemId": "srd:weapon.shortsword",
+          "weight": 2,
+          "quantity": 1
+        },
+        {
+          "itemId": "srd:weapon.longsword",
+          "weight": 2,
+          "quantity": 1
+        },
+        {
+          "itemId": "srd:weapon.shortbow",
+          "weight": 2,
+          "quantity": 1
+        },
+        {
+          "itemId": "srd:armor.studded_leather",
+          "weight": 1,
+          "quantity": 1
+        },
+        {
+          "itemId": "srd:armor.shield",
+          "weight": 2,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "srd:loot.floor_tier_2",
+      "minFloor": 3,
+      "maxFloor": 99,
+      "goldDice": "8d6",
+      "guaranteedGold": 50,
+      "entries": [
+        {
+          "itemId": "srd:item.potion_of_healing",
+          "weight": 4,
+          "quantity": 2
+        },
+        {
+          "itemId": "srd:weapon.rapier",
+          "weight": 2,
+          "quantity": 1
+        },
+        {
+          "itemId": "srd:weapon.greataxe",
+          "weight": 2,
+          "quantity": 1
+        },
+        {
+          "itemId": "srd:weapon.greatsword",
+          "weight": 2,
+          "quantity": 1
+        },
+        {
+          "itemId": "srd:weapon.longbow",
+          "weight": 2,
+          "quantity": 1
+        },
+        {
+          "itemId": "srd:weapon.warhammer",
+          "weight": 2,
+          "quantity": 1
+        },
+        {
+          "itemId": "srd:armor.scale_mail",
+          "weight": 2,
+          "quantity": 1
+        },
+        {
+          "itemId": "srd:armor.breastplate",
+          "weight": 1,
+          "quantity": 1
+        },
+        {
+          "itemId": "srd:armor.chain_mail",
+          "weight": 2,
+          "quantity": 1
+        }
+      ]
+    }
+  ]
+}

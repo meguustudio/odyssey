@@ -1,0 +1,86 @@
+[
+  {
+    "id": "srd:background.soldier",
+    "name": "Soldier",
+    "abilityScoreOptions": [
+      "STR",
+      "DEX",
+      "CON"
+    ],
+    "originFeatId": "srd:feat.savage_attacker",
+    "skillProficiencies": [
+      "ATHLETICS",
+      "INTIMIDATION"
+    ],
+    "toolProficiency": "Gaming Set",
+    "startingEquipmentIds": [
+      "srd:weapon.spear",
+      "srd:weapon.shortbow"
+    ],
+    "startingGoldGp": 14,
+    "description": "Ability Scores: Strength, Dexterity, Constitution Feat: Savage Attacker (see \"Feats\") Skill Proficiencies: Athletics and Intimidation Tool Proficiency: Choose one kind of Gaming Set (see \"Equipment\") Equipment: Choose A or B: (A) Spear, Shortbow, 20 Arrows, Gaming Set (same as above), Healer's Kit, Quiver, Traveler's Clothes, 14 GP; or (B) 50 GP",
+    "equipmentSummary": "Choose A or B: (A) Spear, Shortbow, 20 Arrows, Gaming Set (same as above), Healer's Kit, Quiver, Traveler's Clothes, 14 GP; or (B) 50 GP"
+  },
+  {
+    "id": "srd:background.criminal",
+    "name": "Criminal",
+    "abilityScoreOptions": [
+      "DEX",
+      "CON",
+      "INT"
+    ],
+    "originFeatId": "srd:feat.alert",
+    "skillProficiencies": [
+      "SLEIGHT_OF_HAND",
+      "STEALTH"
+    ],
+    "toolProficiency": "Thieves' Tools",
+    "startingEquipmentIds": [
+      "srd:weapon.dagger",
+      "srd:weapon.dagger"
+    ],
+    "startingGoldGp": 16,
+    "description": "Ability Scores: Dexterity, Constitution, Intelligence Feat: Alert (see \"Feats\") Skill Proficiencies: Sleight of Hand and Stealth Tool Proficiency: Thieves' Tools Equipment: Choose A or B: (A) 2 Daggers, Thieves' Tools, Crowbar, 2 Pouches, Traveler's Clothes, 16 GP; or (B) 50 GP",
+    "equipmentSummary": "Choose A or B: (A) 2 Daggers, Thieves' Tools, Crowbar, 2 Pouches, Traveler's Clothes, 16 GP; or (B) 50 GP"
+  },
+  {
+    "id": "srd:background.acolyte",
+    "name": "Acolyte",
+    "abilityScoreOptions": [
+      "INT",
+      "WIS",
+      "CHA"
+    ],
+    "originFeatId": "srd:feat.magic_initiate_cleric",
+    "skillProficiencies": [
+      "INSIGHT",
+      "RELIGION"
+    ],
+    "toolProficiency": "Calligrapher's Supplies",
+    "startingEquipmentIds": [],
+    "startingGoldGp": 8,
+    "description": "Ability Scores: Intelligence, Wisdom, Charisma Feat: Magic Initiate (Cleric) (see \"Feats\") Skill Proficiencies: Insight and Religion Tool Proficiency: Calligrapher's Supplies Equipment: Choose A or B: (A) Calligrapher's Supplies, Book (prayers), Holy Symbol, Parchment (10 sheets), Robe, 8 GP; or (B) 50 GP",
+    "equipmentSummary": "Choose A or B: (A) Calligrapher's Supplies, Book (prayers), Holy Symbol, Parchment (10 sheets), Robe, 8 GP; or (B) 50 GP"
+  },
+  {
+    "id": "srd:background.sage",
+    "name": "Sage",
+    "abilityScoreOptions": [
+      "CON",
+      "INT",
+      "WIS"
+    ],
+    "originFeatId": "srd:feat.magic_initiate_wizard",
+    "skillProficiencies": [
+      "ARCANA",
+      "HISTORY"
+    ],
+    "toolProficiency": "Calligrapher's Supplies",
+    "startingEquipmentIds": [
+      "srd:weapon.quarterstaff"
+    ],
+    "startingGoldGp": 8,
+    "description": "Ability Scores: Constitution, Intelligence, Wisdom Feat: Magic Initiate (Wizard) (see \"Feats\") Skill Proficiencies: Arcana and History Tool Proficiency: Calligrapher's Supplies Equipment: Choose A or B: (A) Quarterstaff, Calligrapher's Supplies, Book (history), Parchment (8 sheets), Robe, 8 GP; or (B) 50 GP",
+    "equipmentSummary": "Choose A or B: (A) Quarterstaff, Calligrapher's Supplies, Book (history), Parchment (8 sheets), Robe, 8 GP; or (B) 50 GP"
+  }
+]

@@ -1,0 +1,6 @@
+v1.0.0 Public Release
+- Offline SRD 5.2.1 Compendium with search, filters, and bookmarks
+- Level 1 to 20 Character Builder and Live Sheet with custom weapons, features, and spells
+- Pocket DM encounter tracker with initiative, XP budgets, HP/conditions, and inline monster rolls
+- Delve Arena across all 12 classes (Bard, Sorcerer, Warlock, Druid) plus isolated Test-Drive copies
+- Offline .odysseypack importer, Dark Obsidian and Light Parchment themes

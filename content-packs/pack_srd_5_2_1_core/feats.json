@@ -1,0 +1,192 @@
+[
+  {
+    "id": "srd:feat.alert",
+    "name": "Alert",
+    "category": "ORIGIN",
+    "repeatable": false,
+    "hookId": "feat_alert",
+    "summary": "Add your Proficiency Bonus to Initiative rolls; may swap Initiative with a willing ally.",
+    "prerequisite": "",
+    "description": "You gain the following benefits. Initiative Proficiency. When you roll Initiative, you can add your Proficiency Bonus to the roll. Initiative Swap. Immediately after you roll Initiative, you can swap your Initiative with the Initiative of one willing ally in the same combat. You can't make this swap if you or the ally has the Incapacitated condition."
+  },
+  {
+    "id": "srd:feat.savage_attacker",
+    "name": "Savage Attacker",
+    "category": "ORIGIN",
+    "repeatable": false,
+    "hookId": "feat_savage_attacker",
+    "summary": "Once per turn when you hit with a weapon, roll the weapon's damage dice twice and use either roll.",
+    "prerequisite": "",
+    "description": "You've trained to deal particularly damaging strikes. Once per turn when you hit a target with a weapon, you can roll the weapon's damage dice twice and use either roll against the target."
+  },
+  {
+    "id": "srd:feat.magic_initiate_cleric",
+    "name": "Magic Initiate (Cleric)",
+    "category": "ORIGIN",
+    "repeatable": false,
+    "hookId": "feat_magic_initiate_cleric",
+    "summary": "Learn 2 Cleric cantrips and 1 Level 1 Cleric spell castable 1/Long Rest without a slot.",
+    "prerequisite": "",
+    "description": "Origin Feat You gain the following benefits. Two Cantrips. You learn two cantrips of your choice from the Cleric, Druid, or Wizard spell list. Intelligence, Wisdom, or Charisma is your spellcasting ability for this feat's spells (choose when you select this feat). Level 1 Spell. Choose a level 1 spell from the same list you selected for this feat's cantrips. You always have that spell prepared. You can cast it once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest. You can also cast the spell using any spell slots you have. Spell Change. Whenever you gain a new level, you can replace one of the spells you chose for this feat with a different spell of the same level from the chosen spell list. Repeatable. You can take this feat more than once, but you must choose a different spell list each time."
+  },
+  {
+    "id": "srd:feat.magic_initiate_wizard",
+    "name": "Magic Initiate (Wizard)",
+    "category": "ORIGIN",
+    "repeatable": false,
+    "hookId": "feat_magic_initiate_wizard",
+    "summary": "Learn 2 Wizard cantrips and 1 Level 1 Wizard spell castable 1/Long Rest without a slot.",
+    "prerequisite": "",
+    "description": "Origin Feat You gain the following benefits. Two Cantrips. You learn two cantrips of your choice from the Cleric, Druid, or Wizard spell list. Intelligence, Wisdom, or Charisma is your spellcasting ability for this feat's spells (choose when you select this feat). Level 1 Spell. Choose a level 1 spell from the same list you selected for this feat's cantrips. You always have that spell prepared. You can cast it once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest. You can also cast the spell using any spell slots you have. Spell Change. Whenever you gain a new level, you can replace one of the spells you chose for this feat with a different spell of the same level from the chosen spell list. Repeatable. You can take this feat more than once, but you must choose a different spell list each time."
+  },
+  {
+    "id": "srd:feat.skilled",
+    "name": "Skilled",
+    "category": "ORIGIN",
+    "repeatable": true,
+    "hookId": "feat_skilled",
+    "summary": "Gain proficiency in any combination of three skills or tools.",
+    "prerequisite": "",
+    "description": "You gain proficiency in any combination of three skills or tools of your choice. Repeatable. You can take this feat more than once."
+  },
+  {
+    "id": "srd:feat.archery",
+    "name": "Archery",
+    "category": "FIGHTING_STYLE",
+    "repeatable": false,
+    "hookId": "fighting_style_archery",
+    "summary": "Gain a +2 bonus to attack rolls made with Ranged weapons.",
+    "prerequisite": "Fighting Style Feature",
+    "description": "Fighting Style Feat (Prerequisite: Fighting Style Feature) You gain a +2 bonus to attack rolls you make with Ranged weapons."
+  },
+  {
+    "id": "srd:feat.defense",
+    "name": "Defense",
+    "category": "FIGHTING_STYLE",
+    "repeatable": false,
+    "hookId": "fighting_style_defense",
+    "summary": "While wearing Light, Medium, or Heavy armor, gain a +1 bonus to AC.",
+    "prerequisite": "Fighting Style Feature",
+    "description": "Fighting Style Feat (Prerequisite: Fighting Style Feature) While you're wearing Light, Medium, or Heavy armor, you gain a +1 bonus to Armor Class."
+  },
+  {
+    "id": "srd:feat.great_weapon_fighting",
+    "name": "Great Weapon Fighting",
+    "category": "FIGHTING_STYLE",
+    "repeatable": false,
+    "hookId": "fighting_style_gwf",
+    "summary": "When rolling damage for a Two-Handed or Versatile melee weapon wielded in two hands, treat any 1 or 2 on a damage die as a 3.",
+    "prerequisite": "Fighting Style Feature",
+    "description": "Fighting Style Feat (Prerequisite: Fighting Style Feature) When you roll damage for an attack you make with a Melee weapon that you are holding with two hands, you can treat any 1 or 2 on a damage die as a 3. The weapon must have the Two-Handed or Versatile property to gain this benefit."
+  },
+  {
+    "id": "srd:feat.two_weapon_fighting",
+    "name": "Two-Weapon Fighting",
+    "category": "FIGHTING_STYLE",
+    "repeatable": false,
+    "hookId": "fighting_style_twf",
+    "summary": "Add your ability modifier to the damage of the extra attack made with the Light weapon property.",
+    "prerequisite": "Fighting Style Feature",
+    "description": "Fighting Style Feat (Prerequisite: Fighting Style Feature) When you make an extra attack as a result of using a weapon that has the Light property, you can add your ability modifier to the damage of that attack if you aren't already adding it to the damage."
+  },
+  {
+    "id": "srd:feat.asi",
+    "name": "Ability Score Improvement",
+    "category": "GENERAL",
+    "repeatable": true,
+    "hookId": "feat_asi",
+    "summary": "Increase one ability score by 2, or two ability scores by 1 (max 20).",
+    "prerequisite": "Level 4+",
+    "description": "General Feat (Prerequisite: Level 4+) Increase one ability score of your choice by 2, or increase two ability scores of your choice by 1. This feat can't increase an ability score above 20. Repeatable. You can take this feat more than once."
+  },
+  {
+    "id": "srd:feat.grappler",
+    "name": "Grappler",
+    "category": "GENERAL",
+    "repeatable": false,
+    "hookId": "feat_grappler",
+    "summary": "Prerequisite: Level 4+, Strength or Dexterity 13+. Increase STR or DEX by 1 (max 20); Punch and Grab (1/turn on an Attack-action Unarmed Strike hit, deal damage and attempt Grapple); Advantage on attacks against creatures Grappled by you; move Grappled foes of your size or smaller without extra movement cost.",
+    "prerequisite": "Level 4+, Strength or Dexterity 13+",
+    "description": "General Feat (Prerequisite: Level 4+, Strength or Dexterity 13+) You gain the following benefits. Ability Score Increase. Increase your Strength or Dexterity score by 1, to a maximum of 20. Punch and Grab. When you hit a creature with an Unarmed Strike as part of the Attack action on your turn, you can use both the Damage and the Grapple option. You can use this benefit only once per turn. Attack Advantage. You have Advantage on attack rolls against a creature Grappled by you. Fast Wrestler. You don't have to spend extra movement to move a creature Grappled by you if the creature is your size or smaller."
+  },
+  {
+    "id": "srd:feat.magic_initiate_druid",
+    "name": "Magic Initiate (Druid)",
+    "category": "ORIGIN",
+    "prerequisite": "",
+    "repeatable": false,
+    "hookId": "feat_magic_initiate_druid",
+    "summary": "Learn 2 Druid cantrips and 1 Level 1 Druid spell castable 1/Long Rest without a slot.",
+    "description": "Origin Feat You gain the following benefits. Two Cantrips. You learn two cantrips of your choice from the Cleric, Druid, or Wizard spell list. Intelligence, Wisdom, or Charisma is your spellcasting ability for this feat's spells (choose when you select this feat). Level 1 Spell. Choose a level 1 spell from the same list you selected for this feat's cantrips. You always have that spell prepared. You can cast it once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest. You can also cast the spell using any spell slots you have. Spell Change. Whenever you gain a new level, you can replace one of the spells you chose for this feat with a different spell of the same level from the chosen spell list. Repeatable. You can take this feat more than once, but you must choose a different spell list each time."
+  },
+  {
+    "id": "srd:feat.boon_of_combat_prowess",
+    "name": "Boon of Combat Prowess",
+    "category": "EPIC_BOON",
+    "prerequisite": "Level 19+",
+    "repeatable": false,
+    "hookId": "",
+    "summary": "Epic Boon Feat (Prerequisite: Level 19+) You gain the following benefits..",
+    "description": "Epic Boon Feat (Prerequisite: Level 19+) You gain the following benefits. Ability Score Increase. Increase one ability score of your choice by 1, to a maximum of 30. Peerless Aim. When you miss with an attack roll, you can hit instead. Once you use this benefit, you can't use it again until the start of your next turn."
+  },
+  {
+    "id": "srd:feat.boon_of_dimensional_travel",
+    "name": "Boon of Dimensional Travel",
+    "category": "EPIC_BOON",
+    "prerequisite": "Level 19+",
+    "repeatable": false,
+    "hookId": "",
+    "summary": "Epic Boon Feat (Prerequisite: Level 19+) You gain the following benefits..",
+    "description": "Epic Boon Feat (Prerequisite: Level 19+) You gain the following benefits. Ability Score Increase. Increase one ability score of your choice by 1, to a maximum of 30. Blink Steps. Immediately after you take the Attack action or the Magic action, you can teleport up to 30 feet to an unoccupied space you can see."
+  },
+  {
+    "id": "srd:feat.boon_of_fate",
+    "name": "Boon of Fate",
+    "category": "EPIC_BOON",
+    "prerequisite": "Level 19+",
+    "repeatable": false,
+    "hookId": "",
+    "summary": "Epic Boon Feat (Prerequisite: Level 19+) You gain the following benefits..",
+    "description": "Epic Boon Feat (Prerequisite: Level 19+) You gain the following benefits. Ability Score Increase. Increase one ability score of your choice by 1, to a maximum of 30. Improve Fate. When you or another creature within 60 feet of you succeeds on or fails a D20 Test, you can roll 2d4 and apply the total rolled as a bonus or penalty to the d20 roll. Once you use this benefit, you can't use it again until you roll Initiative or finish a Short or Long Rest."
+  },
+  {
+    "id": "srd:feat.boon_of_irresistible_offense",
+    "name": "Boon of Irresistible Offense",
+    "category": "EPIC_BOON",
+    "prerequisite": "Level 19+",
+    "repeatable": false,
+    "hookId": "",
+    "summary": "Epic Boon Feat (Prerequisite: Level 19+) You gain the following benefits..",
+    "description": "Epic Boon Feat (Prerequisite: Level 19+) You gain the following benefits. Ability Score Increase. Increase your Strength or Dexterity score by 1, to a maximum of 30. Overcome Defenses. The Bludgeoning, Piercing, and Slashing damage you deal always ignores Resistance. Overwhelming Strike. When you roll a 20 on the d20 for an attack roll, you can deal extra damage to the target equal to the ability score increased by this feat. The extra damage's type is the same as the attack's type."
+  },
+  {
+    "id": "srd:feat.boon_of_spell_recall",
+    "name": "Boon of Spell Recall",
+    "category": "EPIC_BOON",
+    "prerequisite": "Level 19+, Spellcasting Feature",
+    "repeatable": false,
+    "hookId": "",
+    "summary": "Epic Boon Feat (Prerequisite: Level 19+, Spellcasting Feature) You gain the following benefits..",
+    "description": "Epic Boon Feat (Prerequisite: Level 19+, Spellcasting Feature) You gain the following benefits. Ability Score Increase. Increase your Intelligence, Wisdom, or Charisma score by 1, to a maximum of 30. Free Casting. Whenever you cast a spell with a level 1–4 spell slot, roll 1d4. If the number you roll is the same as the slot's level, the slot isn't expended."
+  },
+  {
+    "id": "srd:feat.boon_of_the_night_spirit",
+    "name": "Boon of the Night Spirit",
+    "category": "EPIC_BOON",
+    "prerequisite": "Level 19+",
+    "repeatable": false,
+    "hookId": "",
+    "summary": "Epic Boon Feat (Prerequisite: Level 19+) You gain the following benefits..",
+    "description": "Epic Boon Feat (Prerequisite: Level 19+) You gain the following benefits. Ability Score Increase. Increase one ability score of your choice by 1, to a maximum of 30. Merge with Shadows. While within Dim Light or Darkness, you can give yourself the Invisible condition as a Bonus Action. The condition ends on you immediately after you take an action, a Bonus Action, or a Reaction. Shadowy Form. While within Dim Light or Darkness, you have Resistance to all damage except Psychic and Radiant."
+  },
+  {
+    "id": "srd:feat.boon_of_truesight",
+    "name": "Boon of Truesight",
+    "category": "EPIC_BOON",
+    "prerequisite": "Level 19+",
+    "repeatable": false,
+    "hookId": "",
+    "summary": "Epic Boon Feat (Prerequisite: Level 19+) You gain the following benefits..",
+    "description": "Epic Boon Feat (Prerequisite: Level 19+) You gain the following benefits. Ability Score Increase. Increase one ability score of your choice by 1, to a maximum of 30. Truesight. You have Truesight with a range of 60 feet."
+  }
+]

@@ -1,0 +1,30 @@
+Odyssey by Meguustudio
+Copyright (c) 2026 Meguustudio
+Maintainer: isostra <isostra@meguustudio.tech>
+=============================================
+
+License Separation
+------------------
+1. Application and Engine Source Code (`core-engine/`, `app/`):
+   Licensed under the GNU General Public License v3.0 or later (GPL-3.0-or-later).
+   See `LICENSE` for full terms.
+
+2. SRD 5.2.1 Core Data Pack (`content-packs/pack_srd_5_2_1_core/`):
+   Licensed under Creative Commons Attribution 4.0 International (CC-BY-4.0).
+
+3. Bundled Fonts (`app/src/main/res/font/`):
+   - Literata (Copyright 2018 The Literata Project Authors / TypeTogether), SIL OFL 1.1
+   - Inter (Copyright 2020 The Inter Project Authors / Rasmus Andersson), SIL OFL 1.1
+   - JetBrains Mono (Copyright 2020 JetBrains s.r.o.), SIL OFL 1.1
+
+4. Brand Identity and Optional External Story Campaign Packs (`.odysseypack`):
+   The Meguustudio name, logomark, Odyssey product name, and official product emblem
+   remain the brand identity of Meguustudio. Optional commercial story campaign packs
+   are distributed separately as external `.odysseypack` archives (All Rights Reserved).
+
+System Reference Document 5.2.1 Attribution (CC-BY-4.0)
+-------------------------------------------------------
+This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”)
+by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd.
+The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International
+License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
